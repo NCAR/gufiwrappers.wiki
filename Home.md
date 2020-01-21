@@ -49,9 +49,9 @@ And as with **gwrap**, it'd be nice if grprt did something useful when invoked j
 Dave
 
 Thanks, Sidd. Yes, some elaboration in the documentation may address some of my comments (e.g. using --list or not). And also just some simple examples with very brief explanations. What I have in mind is something like
-* ### gwrap
-** Using gwrap alone extracts information for the invoking user's files on all storage systems.
+* ### gwrap 
+Using gwrap alone extracts information for the invoking user's files on all storage systems.
 * ### gwrap --owners=user1,user2 /
-** Extracts HPSS file information for user1 and user2. and so on.
+Extracts HPSS file information for user1 and user2. and so on.
 
 Dave
